@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simone Cerelli - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        /* Custom scrollbar styles (Tailwind doesn't support this directly) */
+        ::-webkit-scrollbar {
+            width: 15px;
+        }
+        ::-webkit-scrollbar-track {
+            box-shadow: inset 0 0 100px #262626;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2e3264;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #292b52;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white overflow-x-hidden select-none">
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 bg-gray-800 z-50 flex items-center justify-center transition-opacity duration-300">
+        <div class="animate-spin rounded-full h-32 w-32 border-t-2 border-b-2 border-white"></div>
+    </div>
+
+    <!-- Main Layout -->
+    <div class="flex h-screen">
+        <!-- Sidebar Navigation -->
+        <header class="fixed top-0 left-0 h-screen w-24 bg-gray-800 flex flex-col items-center py-4 z-50 md:w-64 md:left-0 transition-all duration-300">
+            <nav class="flex flex-col space-y-4 mt-8 w-full">
+                <a href="#home" class="text-white hover:bg-gray-700 p-2 rounded text-center md:text-left md:pl-4 uppercase text-sm">Home</a>
+                <a href="#skills" class="text-white hover:bg-gray-700 p-2 rounded text-center md:text-left md:pl-4 uppercase text-sm">Skills</a>
+                <a href="#resume" class="text-white hover:bg-gray-700 p-2 rounded text-center md:text-left md:pl-4 uppercase text-sm">Curriculum</a>
+                <a href="#portfolio" class="text-white hover:bg-gray-700 p-2 rounded text-center md:text-left md:pl-4 uppercase text-sm">Progetti</a>
+                <a href="#contact" class="text-white hover:bg-gray-700 p-2 rounded text-center md:text-left md:pl-4 uppercase text-sm">Contatti</a>
+                <a href="#blog" class="text-white hover:bg-gray-700 p-2 rounded text-center md:text-left md:pl-4 uppercase text-sm">Blog</a>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-1 overflow-y-auto ml-24 md:ml-64">
+            <!-- Home Section -->
+            <section id="home" class="min-h-screen flex items-center justify-center bg-gray-800 py-24 relative">
+                <div class="container mx-auto px-4 text-center">
+                    <img src="path/to/hero-img.jpg" alt="Simone Cerelli" class="w-32 h-32 md:w-80 md:h-80 rounded-full mx-auto mb-6 border-8 border-gray-500/30 shadow-lg">
+                    <h1 class="text-3xl md:text-4xl font-bold uppercase mb-4">Simone Cerelli</h1>
+                    <p class="text-lg md:text-xl text-gray-400">Student & Developer</p>
+                    <a href="#contact" class="mt-6 inline-block bg-purple-600 hover:bg-purple-700 text-white px-6 py-2 rounded-full text-sm uppercase transition-all duration-500 shadow-lg hover:shadow-xl">Contattami</a>
+                </div>
+                <div class="absolute bottom-6 text-center">
+                    <div class="w-8 h-12 mx-auto border-2 border-gray-500 rounded-full relative animate-bounce">
+                        <div class="w-1 h-1 bg-white rounded-full absolute top-2 left-1/2 transform -translate-x-1/2"></div>
+                    </div>
+                    <p class="text-xs mt-2 uppercase text-gray-400">Scorri per scoprire</p>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="py-24 bg-gray-700">
+                <div class="container mx-auto px-4">
+                    <div class="text-center mb-20">
+                        <h2 class="text-3xl font-bold uppercase">Chi sono?</h2>
+                        <span class="inline-block mt-4 text-xs uppercase text-gray-400 relative pl-20 before:content-[''] before:absolute before:left-0 before:top-2 before:w-12 before:h-px before:bg-gray-500 after:content-[''] after:absolute after:left-12 after:top-1.5 after:w-1.5 after:h-1.5 after:bg-gray-500 after:rounded-full"></span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <img src="path/to/about-img.jpg" alt="About" class="w-full h-auto rounded-lg shadow-lg">
+                        </div>
+                        <div>
+                            <p class="text-gray-400 mb-6">Sono uno studente appassionato di informatica e marketing, sempre pronto a mettermi alla prova...</p>
+                            <ul class="space-y-4 text-gray-400">
+                                <li><b>Nome:</b> Simone Cerelli</li>
+                                <li><b>Instagram:</b> <a href="#" class="underline hover:text-white">@simone.cerelli</a></li>
+                                <li><b>Età:</b> [Età]</li>
+                                <li><b>GitHub:</b> <a href="#" class="underline hover:text-white">AtomixDem</a></li>
+                                <li><b>Località:</b> Roma, RM</li>
+                                <li><b>Email:</b> <a href="#" class="underline hover:text-white">[Email]</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12">
+                        <div class="text-center">
+                            <h3 class="text-4xl font-bold">28</h3>
+                            <p class="text-gray-400">Progetti terminati</p>
+                        </div>
+                        <!-- Repeat for other counters -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="py-24 bg-gray-800">
+                <div class="container mx-auto px-4">
+                    <div class="text-center mb-20">
+                        <h2 class="text-3xl font-bold uppercase">Le mie Skills</h2>
+                        <span class="inline-block mt-4 text-xs uppercase text-gray-400 relative pl-20 before:content-[''] before:absolute before:left-0 before:top-2 before:w-12 before:h-px before:bg-gray-500 after:content-[''] after:absolute after:left-12 after:top-1.5 after:w-1.5 after:h-1.5 after:bg-gray-500 after:rounded-full"></span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                        <div class="text-center">
+                            <span class="text-4xl mb-4 block">🎨</span>
+                            <h5 class="text-xl font-semibold mb-2">Graphic Design</h5>
+                            <p class="text-gray-400">Negli ultimi anni ho imparato molto ad utilizzare software come Adobe Photoshop...</p>
+                        </div>
+                        <!-- Repeat for other skills -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resume Section -->
+            <section id="resume" class="py-24 bg-gray-700">
+                <div class="container mx-auto px-4">
+                    <div class="text-center mb-20">
+                        <h2 class="text-3xl font-bold uppercase">Curriculum</h2>
+                        <span class="inline-block mt-4 text-xs uppercase text-gray-400 relative pl-20 before:content-[''] before:absolute before:left-0 before:top-2 before:w-12 before:h-px before:bg-gray-500 after:content-[''] after:absolute after:left-12 after:top-1.5 after:w-1.5 after:h-1.5 after:bg-gray-500 after:rounded-full"></span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                        <div>
+                            <h3 class="text-2xl font-semibold mb-6">La mia istruzione</h3>
+                            <div class="mb-8">
+                                <h5 class="text-lg font-semibold">Scuola Superiore</h5>
+                                <p class="text-gray-400">Istituto Tecnico Industriale “G. Armellini” - 2020-2025</p>
+                                <p class="text-gray-400">Informatica & Sistemi</p>
+                            </div>
+                            <!-- Repeat for other education -->
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-semibold mb-6">Le mie abilità</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-gray-400">HTML5</p>
+                                    <div class="w-full bg-gray-600 h-1 rounded-full"><div class="bg-purple-600 h-1 rounded-full" style="width: 90%"></div></div>
+                                </div>
+                                <!-- Repeat for other skills -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Portfolio Section -->
+            <section id="portfolio" class="py-24 bg-gray-800">
+                <div class="container mx-auto px-4">
+                    <div class="text-center mb-20">
+                        <h2 class="text-3xl font-bold uppercase">I Miei Lavori</h2>
+                        <span class="inline-block mt-4 text-xs uppercase text-gray-400 relative pl-20 before:content-[''] before:absolute before:left-0 before:top-2 before:w-12 before:h-px before:bg-gray-500 after:content-[''] after:absolute after:left-12 after:top-1.5 after:w-1.5 after:h-1.5 after:bg-gray-500 after:rounded-full"></span>
+                    </div>
+                    <div class="flex justify-end mb-12">
+                        <ul class="flex flex-wrap gap-2">
+                            <li class="px-4 py-2 bg-purple-600 text-white rounded-full cursor-pointer">Tutti gli anni</li>
+                            <!-- Repeat for other filters -->
+                        </ul>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="relative group">
+                            <img src="path/to/project1.jpg" alt="Project" class="w-full h-64 object-cover rounded-lg">
+                            <div class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <div class="text-center">
+                                    <h3 class="text-xl text-white">AtonBox Network 1.0</h3>
+                                    <p class="text-gray-300">Sito Web Non Disponibile</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Repeat for other portfolio items -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="py-24 bg-gray-700">
+                <div class="container mx-auto px-4">
+                    <div class="text-center mb-20">
+                        <h2 class="text-3xl font-bold uppercase">Contatti</h2>
+                        <span class="inline-block mt-4 text-xs uppercase text-gray-400 relative pl-20 before:content-[''] before:absolute before:left-0 before:top-2 before:w-12 before:h-px before:bg-gray-500 after:content-[''] after:absolute after:left-12 after:top-1.5 after:w-1.5 after:h-1.5 after:bg-gray-500 after:rounded-full"></span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <span class="text-3xl mb-4 block">📱</span>
+                            <a href="#" class="text-lg font-semibold underline hover:no-underline">WhatsApp</a>
+                            <p class="text-gray-400">Scrivimi un messaggio</p>
+                        </div>
+                        <!-- Repeat for other contact methods -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Blog Section -->
+            <section id="blog" class="py-24 bg-gray-800">
+                <div class="container mx-auto px-4">
+                    <div class="text-center mb-20">
+                        <h2 class="text-3xl font-bold uppercase">I miei articoli</h2>
+                        <span class="inline-block mt-4 text-xs uppercase text-gray-400 relative pl-20 before:content-[''] before:absolute before:left-0 before:top-2 before:w-12 before:h-px before:bg-gray-500 after:content-[''] after:absolute after:left-12 after:top-1.5 after:w-1.5 after:h-1.5 after:bg-gray-500 after:rounded-full"></span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-gray-800/50 border border-gray-700 rounded-lg overflow-hidden">
+                            <img src="path/to/blog-img.jpg" alt="Blog" class="w-full h-64 object-cover">
+                            <div class="p-4">
+                                <span class="inline-block px-3 py-1 bg-gray-600 text-white text-xs uppercase mb-2">Business</span>
+                                <h3 class="text-lg font-semibold">L'importanza di un sito web per la tua attività</h3>
+                                <p class="text-gray-400">Perché è così importante avere un sito web...</p>
+                                <p class="text-gray-400 mt-2 text-sm">5 Dicembre, 2023 - Simone Cerelli</p>
+                            </div>
+                        </div>
+                        <!-- Repeat for other blog posts -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="py-12 bg-gray-900 text-center">
+                <p class="text-gray-400">© 2023 Simone Cerelli. Tutti i diritti riservati.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Scripts (Presumed from original) -->
+    <script>
+        // Preloader fade out
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            preloader.classList.add('opacity-0');
+            setTimeout(() => preloader.style.display = 'none', 300);
+        });
+        // Add your hamburger menu toggle or other JS here if needed
+    </script>
+</body>
+</html>
